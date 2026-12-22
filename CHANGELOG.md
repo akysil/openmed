@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Added offline FHIR R4 `CodeSystem/$subsumes` for registered ICD-10-CM and
+  HPO releases, with typed errors for unknown codes and unavailable hierarchies.
 - Define versioned intended-use declarations: four regulatory tiers, their
   safeguard obligations and frozen capability declarations with canonical
   SHA-256 digests. Declarations refuse autonomous clinical action and
